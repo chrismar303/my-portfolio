@@ -6,8 +6,6 @@ import projectFive from './assets/images/project5.jpg';
 import foodDraw from './assets/images/food-draw.png';
 import aboutImage from './assets/images/about3.JPG';
 import { FaVuejs, FaReact, FaPython, FaJs, FaNodeJs, FaJava, FaHtml5, FaCss3Alt, FaGraduationCap } from "react-icons/fa";
-import { RiFilePaper2Line } from "react-icons/ri";
-import { SiCplusplus } from 'react-icons/si';
 
 export const aboutData = {
     image: aboutImage,
@@ -17,9 +15,8 @@ export const aboutData = {
         I am a first-generation university graduate from the University of California.
         I graduated with my Bachelor of Science in Computer Science with a specialization in Systems and Software.`,
     education: [ 
-        { title: 'University of California, Irvine', subtitle: 'B.S. Computer Science', type: 'Degree', icon: < FaGraduationCap /> },
-        { title: 'React Native Course', subtitle: 'Udemy', type: 'Certificate', icon: <RiFilePaper2Line /> },
-        { title: 'Web Developers Course', subtitle: 'Udemy', type: 'Certificate', icon: <RiFilePaper2Line /> }
+        { title: 'University of California, Irvine (December 2025)', subtitle: 'Master of Science in Computer Science', type: 'Degree', icon: < FaGraduationCap /> },
+        { title: 'University of California, Irvine', subtitle: 'Bachelor of Science in Computer Science', type: 'Degree', icon: < FaGraduationCap /> },
     ],
     skills: { 
         'Vue': { icon: <FaVuejs />, color: 'text-green-500' },
@@ -30,7 +27,6 @@ export const aboutData = {
         'Node': { icon: <FaNodeJs />, color: 'text-green-500' },
         'HTML': { icon: <FaHtml5 />, color: 'text-red-500'},
         'CSS': { icon: <FaCss3Alt />, color: 'text-blue-700' }
-        // 'C++': { icon: <SiCplusplus />, color: 'text-blue-500' }
     }
 
 }
