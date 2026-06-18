@@ -10,10 +10,9 @@ import { FaVuejs, FaReact, FaPython, FaJs, FaNodeJs, FaJava, FaHtml5, FaCss3Alt,
 export const aboutData = {
     image: aboutImage,
     imageAlt: 'me',
-    body: `My name is Christian Martinez. I am a Software Engineer currently working as Full Stack Engineer.
-        I accidentally entered the Web Development industry in 2021 but found a passion for creating amazing things for the web!
-        I am a first-generation university graduate from the University of California.
-        I graduated with my Bachelor of Science in Computer Science with a specialization in Systems and Software.`,
+    body: `Hi! I am Chrismar, a Software Engineer and first-generation university graduate from the University of California, Irvine. I recently completed my Master of Science in Computer Science after earning my Bachelor of Science.\n
+           I accidentally found my way into web development in 2021 and quickly discovered a passion for creating things for the web. What started as an unexpected career path turned into a genuine love for building software and solving problems. Since then, I've worked as a Full Stack Engineer, building everything from user interfaces and backend services to cloud infrastructure and distributed systems.\n
+           During my master's studies, I became especially interested in AI, particularly LLMs, and how these technologies can be applied to solve real-world software engineering problems.`,
     education: [ 
         { title: 'University of California, Irvine (December 2025)', subtitle: 'Master of Science in Computer Science', type: 'Degree', icon: < FaGraduationCap /> },
         { title: 'University of California, Irvine', subtitle: 'Bachelor of Science in Computer Science', type: 'Degree', icon: < FaGraduationCap /> },
