@@ -8,7 +8,8 @@ import llmTest from './assets/images/llm-test-gen.png';
 import fuzzySearch from './assets/images/fuzzy-search.png';
 import bandwithQoS from './assets/images/bandwidth-QoS.png';
 import aboutImage from './assets/images/about3.JPG';
-import { FaVuejs, FaReact, FaPython, FaJs, FaNodeJs, FaJava, FaHtml5, FaCss3Alt, FaGraduationCap } from "react-icons/fa";
+import { FaReact, FaPython, FaJs, FaNodeJs, FaJava, FaGraduationCap } from "react-icons/fa";
+import { SiTypescript, SiNextdotjs, SiPostgresql, SiGit, SiDocker, SiVite } from "react-icons/si";
 
 export const aboutData = {
     image: aboutImage,
@@ -21,14 +22,17 @@ export const aboutData = {
         { title: 'University of California, Irvine', subtitle: 'Bachelor of Science in Computer Science', type: 'Degree', icon: < FaGraduationCap /> },
     ],
     skills: { 
-        'Vue': { icon: <FaVuejs />, color: 'text-green-500' },
+        'Next': { icon: <SiNextdotjs /> },
+        'Typescript': { icon: <SiTypescript />, color: 'text-blue-700' },
         'React': { icon: <FaReact />, color: 'text-blue-500' },
-        'Java': { icon: <FaJava />, color: 'text-red-500' },
-        'Javascript': { icon: <FaJs />, color: 'text-yellow-200' },
-        'Python' : { icon: <FaPython />, color: 'text-yellow-400'},
         'Node': { icon: <FaNodeJs />, color: 'text-green-500' },
-        'HTML': { icon: <FaHtml5 />, color: 'text-red-500'},
-        'CSS': { icon: <FaCss3Alt />, color: 'text-blue-700' }
+        'Javascript': { icon: <FaJs />, color: 'text-yellow-200' },
+        'Java': { icon: <FaJava />, color: 'text-red-500' },
+        'Python' : { icon: <FaPython />, color: 'text-yellow-400'},
+        'SQL': { icon: <SiPostgresql />, color: 'text-blue-500' },
+        'Git': { icon: <SiGit />, color: 'text-red-600' },
+        'Docker': { icon: <SiDocker />, color: 'text-blue-700' },
+        'Vite': { icon: <SiVite />, color: 'text-purple-700' }
     }
 
 }
