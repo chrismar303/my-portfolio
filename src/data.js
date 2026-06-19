@@ -4,6 +4,9 @@ import projectThree from './assets/images/project3.jpg';
 import projectFour from './assets/images/project4.png';
 import projectFive from './assets/images/project5.jpg';
 import foodDraw from './assets/images/food-draw.png';
+import llmTest from './assets/images/llm-test-gen.png';
+import fuzzySearch from './assets/images/fuzzy-search.png';
+import bandwithQoS from './assets/images/bandwidth-QoS.png';
 import aboutImage from './assets/images/about3.JPG';
 import { FaVuejs, FaReact, FaPython, FaJs, FaNodeJs, FaJava, FaHtml5, FaCss3Alt, FaGraduationCap } from "react-icons/fa";
 
@@ -31,6 +34,30 @@ export const aboutData = {
 }
 
 export const projectsData = [
+    {
+        title: 'LLM-Based Concurrency Test Generation',
+        description: 'Used Large Language Models to generate concurrency-focused test cases for lock-free data structures. Evaluated the ability of LLMs to uncover race conditions, ABA problems, and atomicity violations through multithreaded stress testing.',
+        github: 'https://drive.google.com/file/d/16SJEM9b6aGKtjZbeq2snAGdxct7UWNKa/view?usp=sharing',
+        tags: [' C++20', 'Concurrency', 'LLMs'],
+        date: 'June 2025',
+        image: llmTest
+    },
+    {
+        title: 'Distributed Wikipedia Fuzzy Search Engine',
+        description: 'Built a distributed search engine capable of indexing and querying large-scale Wikipedia datasets. Developed frontend and backend services, load balancing, and distributed query execution on AWS.',
+        github: 'https://drive.google.com/file/d/1iM0V1bcnAr-0vM0ICqABHmmKx0LCKT_Y/view?usp=sharing',
+        tags: ['ReactJS', 'NodeJS', 'Express', 'AWS', 'EC2', 'Apache', 'Lucene'],
+        date: 'March 2025',
+        image: fuzzySearch
+    },
+    {
+        title: 'ML-Based Network QoS Control',
+        description: 'Explored machine learning approaches for adaptive network QoS control using Autoencoder and LSTM models. Evaluated performance under dynamic network conditions including congestion, latency, and packet loss.',
+        github: 'https://drive.google.com/file/d/1iM0V1bcnAr-0vM0ICqABHmmKx0LCKT_Y/view?usp=sharing',
+        tags: ['Python', 'Deep Learning', 'Networking'],
+        date: 'December 2025',
+        image: bandwithQoS
+    },
     {
         title: 'Food Draw',
         description: 'A fun Vue 3 Application to help you and your buddies choose a great restaurant so you all can stop the fighting and start the eating.',
