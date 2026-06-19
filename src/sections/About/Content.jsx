@@ -7,7 +7,7 @@ const Content = () => {
         <div className="flex-1 p-2 lg:h-1/2 lg:m-auto lg:pl-8 ">
             {/* about */}
             <ContentSection title="Who I Am">
-                <p className="mt-2 font-light">{aboutData.body}</p>
+                <p className="mt-2 font-light whitespace-pre-line">{aboutData.body}</p>
             </ContentSection>
             {/* Education */}
             <ContentSection title="Education">
