@@ -41,7 +41,7 @@ export const projectsData = [
     {
         title: 'LLM-Based Concurrency Test Generation',
         description: 'Used Large Language Models to generate concurrency-focused test cases for lock-free data structures. Evaluated the ability of LLMs to uncover race conditions, ABA problems, and atomicity violations through multithreaded stress testing.',
-        github: 'https://drive.google.com/file/d/16SJEM9b6aGKtjZbeq2snAGdxct7UWNKa/view?usp=sharing',
+        github: 'https://drive.google.com/file/d/1AZzVFy5-ID81UrxeHZVoGAaGUP02yZ6R/view?usp=sharing',
         tags: [' C++20', 'Concurrency', 'LLMs'],
         date: 'June 2025',
         image: llmTest
