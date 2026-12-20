@@ -116,5 +116,5 @@ export const personalData = {
     phone: '1 (626) 460-0121',
     email: 'Chrismar303.dev@gmail.com',
     location: 'Los Angeles & Orange Country Area',
-    resume: 'https://drive.google.com/file/d/12fKdt2FaU1yxyAZ3P0NS9phX6jpZ1HqQ/view?usp=sharing'
+    resume: 'https://drive.google.com/file/d/1Ifv_IB9OnhFl9KeHrue34ehYE4Xkuz2E/view?usp=sharing'
 }
