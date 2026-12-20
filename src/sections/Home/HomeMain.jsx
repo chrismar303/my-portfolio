@@ -82,10 +82,4 @@ function Buttons() {
     )
 }
 
-function KeypointText({ text }) {
-    return (
-        <span className="font-bold text-red-600">{text} </span>
-    )
-}
-
 export default HomeMain;
