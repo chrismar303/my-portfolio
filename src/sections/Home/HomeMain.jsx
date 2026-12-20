@@ -32,6 +32,12 @@ function Hero() {
             <p className="mt-2 text-sm text-gray-500 md:text-base">
                 Helping startups and businesses build, improve, and scale their software products.
             </p>
+            <div className="flex items-center gap-2 mt-3">
+                <span className="w-2 h-2 rounded-full bg-green-500 flex-shrink-0" />
+                <p className="text-xs text-gray-500 md:text-sm">
+                    Available for remote full-time and contract opportunities
+                </p>
+            </div>
         </div>      
     )
 }
