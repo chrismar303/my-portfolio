@@ -4,24 +4,26 @@ const Education = () => {
     return (
         <ul>
             {aboutData.education?.map((item, index) => (
-                <li key={index}><EducationItem title={item.title} subtitle={item.subtitle} type={item.type} icon={item.icon} /></li>
+                <li key={index}><EducationItem title={item.title} subtitle={item.subtitle} date={item.date} icon={item.icon} /></li>
             ))}
         </ul>
     )
 }
 
-function EducationItem({ title, subtitle, type, icon }) {
+function EducationItem({ title, subtitle, date, icon }) {
     return (
         <div className="flex bg-gray-50 shadow p-4 mt-2">
             {/* left: main info */}
-            <div className="flex flex-1 flex-col justify-between">
+            <div className="flex flex-1 flex-col">
                 <h4 className="font-semibold">{title}</h4>
-                <h6 className="font-light">{subtitle}</h6>
+                <p className="font-light text-gray-600">{subtitle}</p>
+                {date && (
+                    <p className="text-xs text-gray-500 mt-1">{date}</p>
+                )}
             </div>
             {/* right: extra data */}
-            <div className="flex items-center flex-col justify-center w-16">
+            <div className="flex items-center justify-center w-16">
                 <span className="text-lg text-red-500">{icon}</span>
-                <span className="text-xs text-gray-500">{type}</span>
             </div>
         </div>
     )
