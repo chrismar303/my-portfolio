@@ -14,9 +14,9 @@ import { SiTypescript, SiNextdotjs, SiPostgresql, SiGit, SiDocker, SiVite } from
 export const aboutData = {
     image: aboutImage,
     imageAlt: 'me',
-    body: `Hi! I am Chrismar, a Software Engineer and first-generation university graduate from the University of California, Irvine. I recently completed my Master of Science in Computer Science after earning my Bachelor of Science.\n
-           I accidentally found my way into web development in 2021 and quickly discovered a passion for creating things for the web. What started as an unexpected career path turned into a genuine love for building software and solving problems. Since then, I've worked as a Full Stack Engineer, building everything from user interfaces and backend services to cloud infrastructure and distributed systems.\n
-           During my master's studies, I became especially interested in AI, particularly LLMs, and how these technologies can be applied to solve real-world software engineering problems.`,
+    body: `Hi! I am Chrismar, a Software Engineer and first-generation university graduate with both a Bachelor of Science and a Master of Science in Computer Science from the University of California, Irvine.\n
+           I'm passionate about building software, solving complex problems, and bringing ideas to life. My experience includes developing and maintaining production software, building full-stack applications, and working with cloud infrastructure and distributed systems.\n
+           During my graduate studies, I became especially interested in artificial intelligence, particularly large language models (LLMs) and their practical applications in software engineering. I enjoy exploring emerging technologies and continuously expanding my technical expertise.`,
     education: [ 
         { title: 'University of California, Irvine (December 2025)', subtitle: 'Master of Science in Computer Science', type: 'Degree', icon: < FaGraduationCap /> },
         { title: 'University of California, Irvine', subtitle: 'Bachelor of Science in Computer Science', type: 'Degree', icon: < FaGraduationCap /> },
