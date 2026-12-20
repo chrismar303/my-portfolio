@@ -18,8 +18,8 @@ export const aboutData = {
            I'm passionate about building software, solving complex problems, and bringing ideas to life. My experience includes developing and maintaining production software, building full-stack applications, and working with cloud infrastructure and distributed systems.\n
            During my graduate studies, I became especially interested in artificial intelligence, particularly large language models (LLMs) and their practical applications in software engineering. I enjoy exploring emerging technologies and continuously expanding my technical expertise.`,
     education: [ 
-        { title: 'University of California, Irvine (December 2025)', subtitle: 'Master of Science in Computer Science', type: 'Degree', icon: < FaGraduationCap /> },
-        { title: 'University of California, Irvine', subtitle: 'Bachelor of Science in Computer Science', type: 'Degree', icon: < FaGraduationCap /> },
+        { title: 'Master of Science in Computer Science', subtitle: 'University of California, Irvine', date: 'December 2025', icon: < FaGraduationCap /> },
+        { title: 'Bachelor of Science in Computer Science', subtitle: 'University of California, Irvine', icon: < FaGraduationCap /> },
     ],
     skills: { 
         'Next': { icon: <SiNextdotjs /> },
