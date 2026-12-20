@@ -2,13 +2,13 @@ import Section from '../../components/Section';
 import Technology from './components/Technology';
 
 const Experience = () => {
-    const technologies = ['Vue', 'Javascript', 'Java', 'Spring', 'Hibernate', 'Vuetify', 'HTML5', 'CSS3', 'SCSS', 'Docker', 'MySQL', 'Mongo']
+    const technologies = ['Java', 'JavaScript', 'Python', 'Spring Boot', 'Vue.js', 'SQL', 'MongoDB', 'Docker', 'Azure', 'JUnit', 'Jest', 'Vuetify', 'HTML5', 'CSS3', 'SCSS']
     return (
         <main id="experience" className="flex flex-col justify-center items-center bg-gray-50">
             <Section title="Professional Experience" subtitle="What I have done!">
                 <div className="md:w-3/5 w-4/5">
                     <h2 className="font-bold mb-0">
-                        <span className="text-lg">Software Engineer I</span>
+                        <span className="text-lg">Software Engineer</span>
                         <span className="text-red-500"> @ Applied Medical</span>
                     </h2>
                     <span className="text-sm font-bold text-gray-500">March 2022 - June 2023</span>
@@ -25,7 +25,7 @@ const Experience = () => {
                     {/* TODO update tech? is this only applied tech ?  */}
                     <div className="mt-8">
                         <h4 class="font-semibold text-gray-500 mb-4">Technologies</h4>
-                        <ul className="flex flex-wrap gap-4">
+                        <ul className="flex flex-wrap gap-4 justify-center">
                             {technologies.map(name => (
                                 <li><Technology name={name} /></li>
                             ))}
