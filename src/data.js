@@ -5,6 +5,7 @@ import projectFour from './assets/images/project4.png';
 import projectFive from './assets/images/project5.jpg';
 import foodDraw from './assets/images/food-draw.png';
 import llmTest from './assets/images/llm-test-gen.png';
+import leanMeAI from './assets/images/lean-me-ai.jpeg';
 import fuzzySearch from './assets/images/fuzzy-search.png';
 import bandwithQoS from './assets/images/bandwidth-QoS.png';
 import aboutImage from './assets/images/about3.JPG';
@@ -38,6 +39,15 @@ export const aboutData = {
 }
 
 export const projectsData = [
+    {
+        title: 'LeanMe AI',
+        description: 'Developing a full-stack, location-aware food discovery platform that helps users find meals based on nutritional goals and dietary preferences, with future support for AI-powered recommendations and personalized meal ranking.',
+        link: 'https://lean-me-ai.vercel.app/',
+        github: 'https://github.com/chrismar303/lean-me-ai/',
+        tags: ['React', 'Next.js', 'TypeScript', 'Python', 'FastAPI', 'Tailwind CSS'],
+        date: 'In Development',
+        image: leanMeAI
+    },
     {
         title: 'LLM-Based Concurrency Test Generation',
         description: 'Used Large Language Models to generate concurrency-focused test cases for lock-free data structures. Evaluated the ability of LLMs to uncover race conditions, ABA problems, and atomicity violations through multithreaded stress testing.',
