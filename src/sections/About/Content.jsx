@@ -1,5 +1,4 @@
 import Skills from './Skills';
-import Education from './Education';
 import { aboutData }  from '../../data';
 
 const Content = () => {
@@ -8,10 +7,6 @@ const Content = () => {
             {/* about */}
             <ContentSection title="Who I Am">
                 <p className="mt-2 font-light whitespace-pre-line">{aboutData.body}</p>
-            </ContentSection>
-            {/* Education */}
-            <ContentSection title="Education">
-                <Education />
             </ContentSection>
             {/* skills sections */}
             <ContentSection title="Skills">
