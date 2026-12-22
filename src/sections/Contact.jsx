@@ -35,7 +35,7 @@ const Contact = () => {
                             <FieldGroup>                                    
                                 <Label title="Social Media Links" />
                                 <Details>
-                                    <SocialLinks spacing={5} />
+                                    <SocialLinks />
                                 </Details>
                             </FieldGroup>
                             
