@@ -27,12 +27,12 @@ const AppNavbar = () => {
                     {/* close menu */}
                     <div 
                         onClick={closeMenu}
-                        className="absolute top-3 right-3 text-4xl text-red-700 cursor-pointer lg:hidden"
+                        className="absolute top-3 right-3 text-4xl text-red-500 cursor-pointer lg:hidden"
                     >
                         <MdClose />
                     </div>
                     {/* menu content */}
-                    <h5 className="text-lg font-bold text-red-900 lg:hidden">Chrismar</h5>
+                    <h5 className="text-lg font-bold text-red-500 lg:hidden">Chrismar</h5>
                     <AppLinks onClick={closeMenu} />
                     {/* menu social media links */}
                     <div className="text-lg lg:hidden"><SocialLinks /></div>
