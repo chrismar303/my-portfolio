@@ -15,7 +15,7 @@ const Experience = () => {
                     <span className='text-gray-900'> • </span>
                     <span className="text-sm font-medium text-gray-400">Rancho Santa Margarita, CA</span>
                     {/* TODO update bullet point design */}
-                    <ul class="list-disc flex flex-col gap-2 mt-4 ml-4 bullet-point-list">
+                    <ul className="list-disc flex flex-col gap-2 mt-4 ml-4 bullet-point-list">
                         <li>Developed and maintained production frontend features, pages, and interactive data visualizations for a web-based medical simulation platform used by residents and surgeons</li>
                         <li>Designed and implemented backend services, REST APIs, relational database schemas, and migration scripts supporting core application functionality</li>
                         <li>Designed automated backup and disaster recovery workflows using Dockerized services, scheduled jobs, and Azure cloud storage, identifying and resolving failures in the existing implementation</li>
@@ -24,10 +24,12 @@ const Experience = () => {
                     </ul>
                     {/* TODO update tech? is this only applied tech ?  */}
                     <div className="mt-8">
-                        <h4 class="font-semibold text-gray-500 mb-4">Technologies</h4>
+                        <h4 className="font-semibold text-gray-500 mb-4">Technologies</h4>
                         <ul className="flex flex-wrap gap-4 justify-center">
                             {technologies.map(name => (
-                                <li><Technology name={name} /></li>
+                                <li key={name}>
+                                    <Technology name={name} />
+                                </li>
                             ))}
                         </ul>
                     </div>
