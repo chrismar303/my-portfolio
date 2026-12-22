@@ -60,7 +60,7 @@ export const projectsData = [
             url: 'https://drive.google.com/file/d/1AZzVFy5-ID81UrxeHZVoGAaGUP02yZ6R/view?usp=sharing',
             label: 'View Report'
         },
-        tags: [' C++20', 'Concurrency', 'LLMs'],
+        tags: ['C++20', 'Concurrency', 'LLMs'],
         date: 'June 2025',
         image: llmTest
     },
@@ -81,7 +81,7 @@ export const projectsData = [
         title: 'ML-Based Network QoS Control',
         description: 'Explored machine learning approaches for adaptive network QoS control using Autoencoder and LSTM models. Evaluated performance under dynamic network conditions including congestion, latency, and packet loss.',
         resource: { 
-            url: 'https://drive.google.com/file/d/1iM0V1bcnAr-0vM0ICqABHmmKx0LCKT_Y/view?usp=sharing',
+            url: 'https://drive.google.com/file/d/1Bs46bxp_504GkU8mrkYrMQlJN4R7Se-o/view?usp=sharing',
             label: 'View Report'
         },
         tags: ['Python', 'Deep Learning', 'Networking'],
