@@ -1,6 +1,6 @@
 import Section from '../../components/Section';
 import Project from './Project'
-import { projectsData } from '../../data.js';
+import { projectsData } from '../../data';
 
 const Projects = () => {
 // TODO: make card have max-size
