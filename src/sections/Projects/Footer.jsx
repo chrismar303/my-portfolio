@@ -14,9 +14,14 @@ const Footer = ({ tags }) => {
 
 function Tags({ tags }) {
     return (
-        <div className="flex text-xs gap-x-4 gap-y-2 py-1 overflow-x-auto">
+        <div className="flex items-center text-xs gap-x-4 gap-y-2 py-1 overflow-x-auto">
             {tags.map(tag => (
-                <span className="bg-red-100 text-red-600 px-4 py-0.5 font-semibold rounded-xl">{tag}</span>
+                <span
+                    key={tag}
+                    className="bg-red-100 text-red-600 px-4 py-0.5 font-semibold rounded-xl whitespace-nowrap shrink-0"
+                >
+                    {tag}
+                </span>
             ))}
         </div>
     )
