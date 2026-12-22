@@ -43,7 +43,10 @@ export const projectsData = [
         id: 1,
         title: 'LeanMe AI',
         description: 'Developing a full-stack, location-aware food discovery platform that helps users find meals based on nutritional goals and dietary preferences, with future support for AI-powered recommendations and personalized meal ranking.',
-        link: 'https://lean-me-ai.vercel.app/',
+        resource: { 
+            url: 'https://lean-me-ai.vercel.app/',
+            label: 'Live Demo'
+        },
         github: 'https://github.com/chrismar303/lean-me-ai/',
         tags: ['React', 'Next.js', 'TypeScript', 'Python', 'FastAPI', 'Tailwind CSS'],
         date: 'In Development',
@@ -53,7 +56,10 @@ export const projectsData = [
         id: 2,
         title: 'LLM-Based Concurrency Test Generation',
         description: 'Used Large Language Models to generate concurrency-focused test cases for lock-free data structures. Evaluated the ability of LLMs to uncover race conditions, ABA problems, and atomicity violations through multithreaded stress testing.',
-        github: 'https://drive.google.com/file/d/1AZzVFy5-ID81UrxeHZVoGAaGUP02yZ6R/view?usp=sharing',
+        resource: {
+            url: 'https://drive.google.com/file/d/1AZzVFy5-ID81UrxeHZVoGAaGUP02yZ6R/view?usp=sharing',
+            label: 'View Report'
+        },
         tags: [' C++20', 'Concurrency', 'LLMs'],
         date: 'June 2025',
         image: llmTest
@@ -62,7 +68,10 @@ export const projectsData = [
         id: 3,
         title: 'Distributed Wikipedia Fuzzy Search Engine',
         description: 'Built a distributed search engine capable of indexing and querying large-scale Wikipedia datasets. Developed frontend and backend services, load balancing, and distributed query execution on AWS.',
-        github: 'https://drive.google.com/file/d/1iM0V1bcnAr-0vM0ICqABHmmKx0LCKT_Y/view?usp=sharing',
+        resource: { 
+            url: 'https://drive.google.com/file/d/1iM0V1bcnAr-0vM0ICqABHmmKx0LCKT_Y/view?usp=sharing',
+            label: 'View Report'
+        },
         tags: ['ReactJS', 'NodeJS', 'Express', 'AWS', 'EC2', 'Apache', 'Lucene'],
         date: 'March 2025',
         image: fuzzySearch
@@ -71,7 +80,10 @@ export const projectsData = [
         id: 4,
         title: 'ML-Based Network QoS Control',
         description: 'Explored machine learning approaches for adaptive network QoS control using Autoencoder and LSTM models. Evaluated performance under dynamic network conditions including congestion, latency, and packet loss.',
-        github: 'https://drive.google.com/file/d/1iM0V1bcnAr-0vM0ICqABHmmKx0LCKT_Y/view?usp=sharing',
+        resource: { 
+            url: 'https://drive.google.com/file/d/1iM0V1bcnAr-0vM0ICqABHmmKx0LCKT_Y/view?usp=sharing',
+            label: 'View Report'
+        },
         tags: ['Python', 'Deep Learning', 'Networking'],
         date: 'December 2025',
         image: bandwithQoS
@@ -89,7 +101,10 @@ export const projectsData = [
         id: 6,
         title: 'COVID-19 Tracker', 
         description: 'A React Application that tracks global data pertaining to COVID-19. Also allows for country-specific inspection of data.\n', 
-        link: 'https://covid-19-tracker-e0dc2.firebaseapp.com/',
+        resource: { 
+            url: 'https://covid-19-tracker-e0dc2.firebaseapp.com/',
+            label: 'Demo'
+        },
         tags: ['React', 'CovidAPI', 'NewsAPI'],
         date: 'September 2020',
         image: projectOne 
@@ -98,7 +113,10 @@ export const projectsData = [
         id: 7, 
         title: 'FOODAR', 
         description: 'A NodeJS Fullstack Application that tracks a user’s list of establishments or restaurants the user would like to visit. When the logs in, establishments are listed in the order of closest proximity', 
-        link: 'https://hidden-retreat-20671.herokuapp.com/',
+        resource: { 
+            url: 'https://hidden-retreat-20671.herokuapp.com/',
+            label: 'Demo'
+        },
         tags: ['NodeJs', 'EJS', 'TailwindCSS', 'HTML', 'CSS3', 'Mongoose', 'PassportJS', 'YelpAPI'],
         date: 'August 2020',
         image: projectTwo 

@@ -42,14 +42,14 @@ function ProjectLinks({ project }) {
                     GitHub
                 </a>
             }
-            {project.link &&
+            {project.resource &&
                 <a
-                    href={project.link}
+                    href={project.resource.url}
                     className="flex-1 font-semibold text-red-500 border-red-500 border rounded-sm px-4 py-2 hover:bg-red-500 hover:text-white transition ease-in"
                     target="_blank"
                     rel="noopener noreferrer"
                 >
-                    Demo
+                    {project.resource.label}
                 </a>
             }
         </div>
