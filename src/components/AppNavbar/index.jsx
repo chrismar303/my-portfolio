@@ -35,7 +35,7 @@ const AppNavbar = () => {
                     <h5 className="text-lg font-bold text-red-900 lg:hidden">Chrismar</h5>
                     <AppLinks onClick={closeMenu} />
                     {/* menu social media links */}
-                    <div className="text-lg lg:hidden"><SocialLinks spacing={2} /></div>
+                    <div className="text-lg lg:hidden"><SocialLinks /></div>
                 </div>
             </nav>
         </header>

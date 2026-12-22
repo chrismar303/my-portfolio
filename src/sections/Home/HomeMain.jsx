@@ -70,7 +70,7 @@ function Details() {
 function Socials() {
     return (
         <div className="text-xs mt-4" >
-            <SocialLinks spacing={3} />
+            <SocialLinks />
         </div>
     )
 }
