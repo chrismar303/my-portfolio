@@ -40,6 +40,7 @@ export const aboutData = {
 
 export const projectsData = [
     {
+        id: 1,
         title: 'LeanMe AI',
         description: 'Developing a full-stack, location-aware food discovery platform that helps users find meals based on nutritional goals and dietary preferences, with future support for AI-powered recommendations and personalized meal ranking.',
         link: 'https://lean-me-ai.vercel.app/',
@@ -49,6 +50,7 @@ export const projectsData = [
         image: leanMeAI
     },
     {
+        id: 2,
         title: 'LLM-Based Concurrency Test Generation',
         description: 'Used Large Language Models to generate concurrency-focused test cases for lock-free data structures. Evaluated the ability of LLMs to uncover race conditions, ABA problems, and atomicity violations through multithreaded stress testing.',
         github: 'https://drive.google.com/file/d/1AZzVFy5-ID81UrxeHZVoGAaGUP02yZ6R/view?usp=sharing',
@@ -57,6 +59,7 @@ export const projectsData = [
         image: llmTest
     },
     {
+        id: 3,
         title: 'Distributed Wikipedia Fuzzy Search Engine',
         description: 'Built a distributed search engine capable of indexing and querying large-scale Wikipedia datasets. Developed frontend and backend services, load balancing, and distributed query execution on AWS.',
         github: 'https://drive.google.com/file/d/1iM0V1bcnAr-0vM0ICqABHmmKx0LCKT_Y/view?usp=sharing',
@@ -65,6 +68,7 @@ export const projectsData = [
         image: fuzzySearch
     },
     {
+        id: 4,
         title: 'ML-Based Network QoS Control',
         description: 'Explored machine learning approaches for adaptive network QoS control using Autoencoder and LSTM models. Evaluated performance under dynamic network conditions including congestion, latency, and packet loss.',
         github: 'https://drive.google.com/file/d/1iM0V1bcnAr-0vM0ICqABHmmKx0LCKT_Y/view?usp=sharing',
@@ -73,6 +77,7 @@ export const projectsData = [
         image: bandwithQoS
     },
     {
+        id: 5,
         title: 'Food Draw',
         description: 'A fun Vue 3 Application to help you and your buddies choose a great restaurant so you all can stop the fighting and start the eating.',
         github: 'https://github.com/chrismar303/food-of-luck',
@@ -80,7 +85,8 @@ export const projectsData = [
         date: 'In Progress 🔨',
         image: foodDraw
     },
-    { 
+    {
+        id: 6,
         title: 'COVID-19 Tracker', 
         description: 'A React Application that tracks global data pertaining to COVID-19. Also allows for country-specific inspection of data.\n', 
         link: 'https://covid-19-tracker-e0dc2.firebaseapp.com/',
@@ -88,7 +94,8 @@ export const projectsData = [
         date: 'September 2020',
         image: projectOne 
     },
-    { 
+    {
+        id: 7, 
         title: 'FOODAR', 
         description: 'A NodeJS Fullstack Application that tracks a user’s list of establishments or restaurants the user would like to visit. When the logs in, establishments are listed in the order of closest proximity', 
         link: 'https://hidden-retreat-20671.herokuapp.com/',
@@ -96,7 +103,8 @@ export const projectsData = [
         date: 'August 2020',
         image: projectTwo 
     },
-    { 
+    {
+        id: 8,
         title: 'Stock ROI Projector', 
         description: 'A Python program that calculates the user’s Return On Investment (ROI) based on the user’s selected time interval and growth expectations.', 
         github: 'https://github.com/chrismar303/stock_projector',
@@ -104,7 +112,8 @@ export const projectsData = [
         date: 'October 2021',
         image: projectThree 
     },
-    { 
+    {
+        id: 9,
         title: 'Class Tracker', 
         description: 'A Python program that uses the selenium library to automate the process of checking a class’ availability status.', 
         github: 'https://github.com/chrismar303/mtsac-class-tracker',
@@ -112,7 +121,8 @@ export const projectsData = [
         date: 'November 2021',
         image: projectFour 
     },
-    { 
+    {
+        id: 10,
         title: 'Movie Showtimes Link Scraper', 
         description: 'A Python program that automates the process of finding all AMC movie showtimes based on a given zip code. Ticket purchase links and showtimes are saved onto a local file.', 
         github: 'https://github.com/chrismar303/movie_showtimes_scraper',

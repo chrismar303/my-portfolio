@@ -6,7 +6,7 @@ const Content = ({ project }) => {
             {/* header */}
             <Header title={project.title} description={project.description} />
             {/* links */}
-            <Button project={project} />
+            <ProjectLinks project={project} />
         </div>
     )
 }
@@ -29,22 +29,31 @@ function Header({ title, description }) {
     )
 }
 
-function Button({ project }) {
+function ProjectLinks({ project }) {
     return (
-        <div className="flex items-center my-4 text-center">
-            {project?.github && 
-                <a href={project.github} className="flex-1 font-semibold text-green-500 border-green-500 border rounded-sm px-4 py-2 hover:bg-green-500 hover:text-white transition ease-in" alt="github" target="_blank" rel="noopener noreferrer">
-                    Github
+        <div className="flex items-center gap-3 my-4 text-center">
+            {project.github &&
+                <a
+                    href={project.github}
+                    className="flex-1 font-semibold text-green-500 border-green-500 border rounded-sm px-4 py-2 hover:bg-green-500 hover:text-white transition ease-in"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub
                 </a>
             }
-            {project?.link &&
-                <a href={project.link} className="flex-1 font-semibold text-red-500 border-red-500 border rounded-sm px-4 py-2 hover:bg-red-500 hover:text-white transition ease-in" alt={project.title} target="_blank" rel="noopener noreferrer">
+            {project.link &&
+                <a
+                    href={project.link}
+                    className="flex-1 font-semibold text-red-500 border-red-500 border rounded-sm px-4 py-2 hover:bg-red-500 hover:text-white transition ease-in"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
                     Demo
                 </a>
             }
-            
         </div>
     )
-} 
+}
 
 export default Content;
