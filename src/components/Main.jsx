@@ -6,13 +6,13 @@ import Contact from '../sections/Contact';
 
 const Main = () => {
     return (
-        <>
+        <main>
             <Home />
             <Experience />
             <About />
             <Projects />
             <Contact />
-        </>
+        </main>
     )
 }
 
