@@ -1,25 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap');
 
 @import "tailwindcss";
-@plugin "@tailwindcss/typography";
 
 body {
     font-family: 'Montserrat', sans-serif;
-}
-
-.sticks {
-    font-family: 'Stick';
-    font-weight: 700;
-}
-
-.prose img {
-    margin-left: auto;
-    margin-right: auto;
-    border-radius: 5px;
-}
-
-.home-name {
-    font-size: 150px;
 }
 
 .bullet-point-list {

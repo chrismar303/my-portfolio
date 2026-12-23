@@ -15,7 +15,7 @@ const AppNavbar = () => {
             <nav className="items-center lg:flex lg:items-center lg:justify-between lg:w-10/12 lg:mx-auto lg:py-3">
                 {/* logo */}
                 <div className="flex p-3 text-red-500 relative">
-                    <h2 className="mx-auto text-xl font-bold">Chrismar</h2>
+                    <p className="mx-auto text-xl font-bold">Chrismar</p>
                     <span
                         className="absolute top-0 left-0 h-full w-full text-xl flex justify-end pr-3 items-center text-gray-500 lg:hidden"
                     >
@@ -32,7 +32,9 @@ const AppNavbar = () => {
                         <MdClose />
                     </div>
                     {/* menu content */}
-                    <h5 className="text-lg font-bold text-red-500 lg:hidden">Chrismar</h5>
+                    <p className="text-lg font-bold text-red-500 lg:hidden">
+                        Chrismar
+                    </p>
                     <AppLinks onClick={closeMenu} />
                     {/* menu social media links */}
                     <div className="text-lg lg:hidden"><SocialLinks /></div>

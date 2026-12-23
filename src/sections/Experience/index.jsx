@@ -4,13 +4,13 @@ import Technology from './components/Technology';
 const Experience = () => {
     const technologies = ['Java', 'JavaScript', 'Python', 'Spring Boot', 'Vue.js', 'SQL', 'MongoDB', 'Docker', 'Azure', 'JUnit', 'Jest', 'Vuetify', 'HTML5', 'CSS3', 'SCSS']
     return (
-        <main id="experience" className="flex flex-col justify-center items-center bg-gray-50">
+        <section id="experience" className="flex flex-col justify-center items-center bg-gray-50">
             <Section title="Professional Experience" subtitle="What I have done!">
                 <div className="md:w-3/5 w-4/5">
-                    <h2 className="font-bold mb-0">
+                    <h3 className="font-bold mb-0">
                         <span className="text-lg">Software Engineer</span>
                         <span className="text-red-500"> @ Applied Medical</span>
-                    </h2>
+                    </h3>
                     <span className="text-sm font-bold text-gray-500">March 2022 - June 2023</span>
                     <span className='text-gray-900'> • </span>
                     <span className="text-sm font-medium text-gray-400">Rancho Santa Margarita, CA</span>
@@ -35,7 +35,7 @@ const Experience = () => {
                     </div>
                 </div>
             </Section>
-        </main>
+        </section>
     )
 }
 

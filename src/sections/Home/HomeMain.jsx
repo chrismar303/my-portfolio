@@ -26,9 +26,15 @@ const HomeMain = () => {
 function Hero() {
     return (
         <div>
-            <h4 className="text-sm font-semibold text-red-500">Imagine. Design. Develop.</h4>
-            <h1 className="text-2xl font-semibold text-gray-800 mt-4 md:text-3xl lg:text-4xl">Chrismar</h1>
-            <h4 className="font-bold text-red-600">Software Engineer | M.S. Computer Science</h4>
+            <p className="text-sm font-semibold text-red-500">
+                Imagine. Design. Develop.
+            </p>
+            <h1 className="text-2xl font-semibold text-gray-800 mt-4 md:text-3xl lg:text-4xl">
+                Chrismar
+            </h1>
+            <p className="font-bold text-red-600">
+                Software Engineer | M.S. Computer Science
+            </p>
             <p className="mt-2 text-sm text-gray-500 md:text-base">
                 Helping startups and businesses build, improve, and scale their software products.
             </p>

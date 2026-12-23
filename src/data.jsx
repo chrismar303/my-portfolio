@@ -154,5 +154,7 @@ export const personalData = {
     phone: '1 (626) 460-0121',
     email: 'Chrismar303.dev@gmail.com',
     location: 'Southern California, USA',
-    resume: 'https://drive.google.com/file/d/1Ifv_IB9OnhFl9KeHrue34ehYE4Xkuz2E/view?usp=sharing'
+    resume: 'https://drive.google.com/file/d/1Ifv_IB9OnhFl9KeHrue34ehYE4Xkuz2E/view?usp=sharing',
+    github: 'https://github.com/chrismar303?tab=repositories',
+    linkedin: 'https://www.linkedin.com/in/christian-martinez303/'
 }

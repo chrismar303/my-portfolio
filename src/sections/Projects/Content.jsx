@@ -23,8 +23,10 @@ function Metadata({ date }) {
 function Header({ title, description }) {
     return (
         <>
-            <h1 className="text-xl font-bold mt-2 ">{title}</h1>    
-            <p className="text-sm text-gray-700 leading-snug">{description}</p>    
+            <h3 className="text-xl font-bold mt-2">{title}</h3>
+            <p className="text-sm text-gray-700 leading-snug">
+                {description}
+            </p>
         </>
     )
 }
