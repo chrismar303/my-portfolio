@@ -150,6 +150,34 @@ export const projectsData = [
     },
 ]
 
+export const timelineData = [
+    {
+        id: 1,
+        date: 'Start',
+        title: 'B.S. Computer Science',
+        subtitle: 'UC Irvine'
+    },
+    {
+        id: 2,
+        date: '2022–2023',
+        title: 'Software Engineer',
+        subtitle: 'Applied Medical'
+    },
+    {
+        id: 3,
+        date: '2023–2025',
+        title: 'M.S. Computer Science',
+        subtitle: 'UC Irvine'
+    },
+    {
+        id: 4,
+        date: 'Present',
+        title: 'Independent Development',
+        subtitle: 'Building LeanMe AI',
+        current: true
+    }
+];
+
 export const personalData = {
     phone: '1 (626) 460-0121',
     email: 'Chrismar303.dev@gmail.com',
