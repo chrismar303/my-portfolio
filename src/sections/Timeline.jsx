@@ -1,3 +1,4 @@
+import { Link } from "react-scroll";
 import { timelineData } from '../data';
 
 const Timeline = () => {
@@ -67,8 +68,21 @@ function TimelineItem({ milestone, alternate }) {
                 </h3>
 
                 <p className="mt-1 text-sm text-gray-500">
-                    {milestone.subtitle}
-                </p>
+                  {milestone.scrollTo ? (
+                      <Link
+                          to={milestone.scrollTo}
+                          smooth={true}
+                          offset={-80}
+                          duration={1250}
+                          className="cursor-pointer underline underline-offset-4
+                              hover:text-red-500 transition-colors"
+                      >
+                          {milestone.subtitle}
+                      </Link>
+                  ) : (
+                      milestone.subtitle
+                  )}
+              </p>
             </div>
 
         </li>

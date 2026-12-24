@@ -50,7 +50,8 @@ export const projectsData = [
         github: 'https://github.com/chrismar303/lean-me-ai/',
         tags: ['React', 'Next.js', 'TypeScript', 'Python', 'FastAPI', 'Tailwind CSS'],
         date: 'In Development',
-        image: leanMeAI
+        image: leanMeAI,
+        slug: 'leanme-ai'
     },
     {
         id: 2,
@@ -174,6 +175,7 @@ export const timelineData = [
         date: 'Present',
         title: 'Independent Development',
         subtitle: 'Building LeanMe AI',
+        scrollTo: 'leanme-ai',
         current: true
     }
 ];
