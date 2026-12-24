@@ -3,7 +3,7 @@ import Footer from './Footer';
 
 const Project = ({ project, reverse }) => {
     return (
-        <article className={`bg-white shadow rounded-sm overflow-hidden lg:shadow-md lg:transform lg:hover:scale-110 lg:duration-500 lg:flex ${reverse ? 'lg:flex-row-reverse' : ''}`}>
+        <article id={project.slug} className={`bg-white shadow rounded-sm overflow-hidden lg:shadow-md lg:transform lg:hover:scale-110 lg:duration-500 lg:flex ${reverse ? 'lg:flex-row-reverse' : ''}`}>
             {/* Card img */}
             <div className="lg:w-1/2 h-50 lg:h-auto bg-gray-100">
                 <img className="w-full h-full" src={project.image} alt={project.title} />
