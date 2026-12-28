@@ -1,11 +1,16 @@
 import { Link } from "react-scroll";
 import SocialLinks from '../../components/SocialLinks';
-import { FaMapMarkerAlt, FaEnvelope, FaPhoneAlt } from 'react-icons/fa';
+import {
+    FaMapMarkerAlt,
+    FaBriefcase,
+    FaArrowRight,
+    FaFileAlt
+} from 'react-icons/fa';
 import { personalData } from "../../data";
 
 const HomeMain = () => {
     return (
-        <div className="flex flex-1 w-full items-center justify-center">
+        <div className="min-w-0">
             <div>
                 {/* Hero  */}
                 <Hero />
@@ -26,47 +31,62 @@ const HomeMain = () => {
 function Hero() {
     return (
         <div>
-            <p className="text-sm font-semibold text-red-500">
-                Imagine. Design. Develop.
-            </p>
-            <h1 className="text-2xl font-semibold text-gray-800 mt-4 md:text-3xl lg:text-4xl">
+            <div className="flex items-center gap-3">
+                <p className="text-sm font-semibold tracking-wide text-red-600">
+                    Imagine. Design. Develop.
+                </p>
+
+                <span
+                    className="h-0.5 w-10 bg-red-600"
+                    aria-hidden="true"
+                />
+            </div>
+
+            <h1 className="mt-4 text-5xl font-bold tracking-tight
+                text-gray-900 sm:text-6xl lg:text-7xl">
                 Chrismar
             </h1>
-            <p className="font-bold text-red-600">
-                Software Engineer | M.S. Computer Science
+
+            <p className="mt-3 text-2xl font-semibold text-red-600 md:text-3xl">
+                Software Engineer
             </p>
-            <p className="mt-2 text-sm text-gray-500 md:text-base">
-                Helping startups and businesses build, improve, and scale their software products.
+
+            <p className="mt-2 text-lg font-semibold text-gray-700 md:text-xl">
+                M.S. Computer Science · UC Irvine
             </p>
-            <div className="flex items-center gap-2 mt-3">
-                <span className="w-2 h-2 rounded-full bg-green-500 flex-shrink-0" />
-                <p className="text-xs text-gray-500 md:text-sm">
-                    Available for remote full-time and contract opportunities
-                </p>
-            </div>
-        </div>      
+
+            <p className="mt-5 max-w-lg text-base leading-relaxed
+                text-gray-600 lg:text-lg">
+                I build full-stack software and explore the intersection
+                of AI, distributed systems, and real-world problem solving.
+            </p>
+        </div>
     )
 }
 
 function Details() {
-    const Detail = ({ text, icon, linkPrefix }) => {
-        return (
-            <div className="flex gap-2 items-center text-sm">
-                <span className="text-red-600">{icon}</span>
-                {linkPrefix?
-                    <a href={`${linkPrefix}:${text}`} className="text-gray-500 hover:text-red-600 transition duration-300">{text}</a>
-                    :
-                    <span className="text-gray-500">{text}</span>
-                }
-            </div>
-        )
-    }
-    
     return (
-        <div className="py-4 flex flex-col gap-2">
-            <Detail icon={<FaPhoneAlt />} text={personalData.phone} linkPrefix="tel" />            
-            <Detail icon={<FaEnvelope />} text={personalData.email} linkPrefix="mailto" />            
-            <Detail icon={<FaMapMarkerAlt />} text={personalData.location} />            
+        <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
+            <Detail
+                icon={<FaMapMarkerAlt />}
+                text={personalData.location}
+            />
+
+            <Detail
+                icon={<FaBriefcase />}
+                text="Previously at Applied Medical"
+            />
+        </div>
+    )
+}
+
+function Detail({ icon, text }) {
+    return (
+        <div className="flex items-center gap-2 text-sm text-gray-600">
+            <span className="text-red-600" aria-hidden="true">
+                {icon}
+            </span>
+            <span>{text}</span>
         </div>
     )
 }
@@ -75,7 +95,7 @@ function Details() {
 
 function Socials() {
     return (
-        <div className="text-xs mt-4" >
+        <div className="mt-6">
             <SocialLinks />
         </div>
     )
@@ -83,13 +103,38 @@ function Socials() {
 
 function Buttons() {
     return (
-        <div className="flex mt-6">
-            <a href={personalData.resume} target="_blank" rel="noreferrer" className="block px-6 py-2 text-xs font-semibold text-white bg-red-500 rounded-md hover:bg-red-400 lg:transform lg:hover:scale-110 lg:duration-500">
-                Resume
-            </a>
-            <Link to={"projects"} spy={true} smooth={true} offset={0} duration={1250} className="block px-6 py-2 mx-4 text-xs font-semibold text-red-600  border border-red-600 rounded-md hover:bg-red-500 hover:text-white cursor-pointer lg:transform lg:hover:scale-110 lg:duration-500">
-                Projects
+        <div className="mt-6 grid grid-cols-1 gap-3 sm:flex sm:flex-wrap">
+            <Link
+                to="projects"
+                smooth={true}
+                offset={-80}
+                duration={1250}
+                href="#projects"
+                className="inline-flex items-center justify-center gap-4
+                    rounded-md bg-red-600 px-6 py-3 text-sm font-semibold
+                    text-white cursor-pointer transition-colors
+                    hover:bg-red-700
+                    focus-visible:outline-2 focus-visible:outline-red-600
+                    focus-visible:outline-offset-2"
+            >
+                View My Work
+                <FaArrowRight aria-hidden="true" />
             </Link>
+
+            <a
+                href={personalData.resume}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-4
+                    rounded-md border border-red-600 px-6 py-3
+                    text-sm font-semibold text-red-600 transition-colors
+                    hover:bg-red-50
+                    focus-visible:outline-2 focus-visible:outline-red-600
+                    focus-visible:outline-offset-2"
+            >
+                View Résumé
+                <FaFileAlt aria-hidden="true" />
+            </a>
         </div>
     )
 }

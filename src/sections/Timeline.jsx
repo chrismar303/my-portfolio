@@ -3,7 +3,7 @@ import { timelineData } from '../data';
 
 const Timeline = () => {
     return (
-        <section id="timeline" className="px-6 py-12">
+        <section id="timeline" className="bg-gray-50 px-6 py-12">
             <div className="max-w-6xl mx-auto">
                 <h2 className="text-2xl font-semibold text-center text-gray-900 mb-8 lg:mb-4">
                     My Journey

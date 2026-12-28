@@ -1,14 +1,27 @@
 import HomeMain from './HomeMain';
 import HomeBanner from './HomeBanner';
+import HeroBackground from './HeroBackground';
+import HeroTransition from './HeroTransition';
+
 const Home = () => {
     return (
-        <section id="home" className="px-6 border-b-2 border-gray-200 min-h-screen">
-            <div className="flex flex-col items-center min-h-screen  py-20 lg:py-32 lg:flex-row">
-                {/* left / top */}
+        <section
+            id="home"
+            className="relative isolate overflow-hidden bg-white"
+        >
+            <HeroBackground />
+
+            <div className="relative z-10 mx-auto grid max-w-7xl
+                items-center gap-12 px-6 pt-28 pb-16
+                lg:grid-cols-2 lg:gap-16 lg:px-12
+                lg:pt-36 lg:pb-16">
+
                 <HomeMain />
-                {/* right / bottom */}
-                <HomeBanner />  
+                <HomeBanner />
+
             </div>
+
+            <HeroTransition />
         </section>
     )
 }
