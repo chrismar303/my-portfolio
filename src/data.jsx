@@ -43,7 +43,7 @@ export const projectsData = [
     {
         id: 0,
         title: 'JobWatcher AI',
-        description: 'An AI-powered job discovery platform that searches applicant tracking systems for remote software engineering opportunities, evaluates and ranks candidate compatibility using structured LLM outputs, and delivers personalized job recommendations through Discord.',
+        description: 'An automated, AI-powered job discovery system that searches applicant tracking systems for remote software engineering opportunities, evaluates and ranks job compatibility using structured LLM outputs, and delivers personalized recommendations through Discord. Features persistent job deduplication, automated testing, and scheduled cloud execution.',
         github: 'https://github.com/chrismar303/job-watcher-ai/',
         tags: ['Python', 'Gemini API', 'Pydantic', 'SQLite', 'Pytest', 'GitHub Actions', 'Discord API'],
         date: 'In Development',
