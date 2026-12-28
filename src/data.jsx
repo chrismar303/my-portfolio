@@ -6,6 +6,7 @@ import projectFive from './assets/images/project5.jpg';
 import foodDraw from './assets/images/food-draw.png';
 import llmTest from './assets/images/llm-test-gen.png';
 import leanMeAI from './assets/images/lean-me-ai.jpeg';
+import jobWatcherAI from './assets/images/discord-notifications.png';
 import fuzzySearch from './assets/images/fuzzy-search.png';
 import bandwithQoS from './assets/images/bandwidth-QoS.png';
 import aboutImage from './assets/images/about3.JPG';
@@ -39,6 +40,16 @@ export const aboutData = {
 }
 
 export const projectsData = [
+    {
+        id: 0,
+        title: 'JobWatcher AI',
+        description: 'An AI-powered job discovery platform that searches applicant tracking systems for remote software engineering opportunities, evaluates and ranks candidate compatibility using structured LLM outputs, and delivers personalized job recommendations through Discord.',
+        github: 'https://github.com/chrismar303/job-watcher-ai/',
+        tags: ['Python', 'Gemini API', 'Pydantic', 'SQLite', 'Pytest', 'GitHub Actions', 'Discord API'],
+        date: 'In Development',
+        image: jobWatcherAI,
+        slug: 'job-watcher-ai'
+    },
     {
         id: 1,
         title: 'LeanMe AI',
