@@ -185,8 +185,8 @@ export const timelineData = [
         id: 4,
         date: 'Present',
         title: 'Independent Development',
-        subtitle: 'Building LeanMe AI',
-        scrollTo: 'leanme-ai',
+        subtitle: 'Building AI-powered software products',
+        scrollTo: 'job-watcher-ai',
         current: true
     }
 ];
