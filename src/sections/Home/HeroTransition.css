@@ -1,0 +1,52 @@
+.hero-transition {
+    --wave-shape: polygon(
+        0% 30%,
+        5% 44%,
+        10% 57%,
+        15% 67%,
+        20% 72%,
+        25% 71%,
+        30% 64%,
+        35% 52%,
+        40% 38%,
+        45% 26%,
+        50% 19%,
+        55% 18%,
+        60% 22%,
+        65% 29%,
+        70% 34%,
+        75% 32%,
+        80% 25%,
+        85% 16%,
+        90% 8%,
+        95% 2%,
+        100% 0%,
+        100% 100%,
+        0% 100%
+    );
+}
+
+.hero-transition-accent,
+.hero-transition-layer {
+    position: absolute;
+    inset: 0;
+    clip-path: var(--wave-shape);
+}
+
+.hero-transition-accent {
+    background: linear-gradient(
+        to bottom,
+        #fca5a5,
+        #fee2e2
+    );
+}
+
+.hero-transition-layer {
+    background: linear-gradient(
+        to bottom,
+        #fff1f2,
+        #f9fafb 80%
+    );
+
+    transform: translateY(1.5px);
+}

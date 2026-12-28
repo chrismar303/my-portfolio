@@ -1,19 +1,46 @@
-import { FaLinkedinIn, FaGithub, FaEnvelope } from "react-icons/fa";
+import { FaLinkedinIn, FaGithub, FaEnvelope } from 'react-icons/fa';
 import { personalData } from '../data';
 
 const SocialLinks = () => {
     return (
-        <span className="inline-flex flex-wrap gap-4 justify-start">
-            <Social icon={<FaGithub />} color="text-green-500" href={personalData.github} label="GitHub" />
-            <Social icon={<FaEnvelope />} color="text-red-500" href={`mailto:${personalData.email}`} label="Email" />
-            <Social icon={<FaLinkedinIn />} color="text-blue-500" href={personalData.linkedin} label="LinkedIn" />
-        </span>
+        <div className="inline-flex flex-wrap gap-3">
+            <Social
+                icon={<FaGithub />}
+                color="text-gray-900"
+                href={personalData.github}
+                label="GitHub"
+            />
+
+            <Social
+                icon={<FaLinkedinIn />}
+                color="text-[#0077B5]"
+                href={personalData.linkedin}
+                label="LinkedIn"
+            />
+
+            <Social
+                icon={<FaEnvelope />}
+                color="text-red-600"
+                href={`mailto:${personalData.email}`}
+                label="Email"
+            />
+        </div>
     )
 }
 
 function Social({ icon, color, href, label }) {
     return (
-        <a href={href} className={`${color} bg-gray-50 p-3 rounded-lg shadow flex items-center duration-300 hover:scale-125`} target="_blank" rel="noopener noreferrer" aria-label={label}>
+        <a
+            href={href}
+            className={`${color} flex h-11 w-11 items-center justify-center
+                rounded-lg border border-gray-100 bg-gray-50 text-lg
+                shadow-sm transition-all duration-200
+                hover:-translate-y-1 hover:shadow-md
+                focus-visible:outline-2 focus-visible:outline-red-600`}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={label}
+        >
             {icon}
         </a>
     )
