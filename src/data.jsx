@@ -58,7 +58,8 @@ export const aboutData = {
                 'Java',
                 'Spring Boot',
                 'Node.js',
-                'Express'
+                'Express',
+                'Pydantic'
             ]
         },
         {
@@ -78,7 +79,7 @@ export const aboutData = {
             title: 'AI & Machine Learning',
             technologies: [
                 'PyTorch',
-                'LLMs',
+                'LLM Integration',
                 'Deep Learning',
                 'Gemini API'
             ]
@@ -94,7 +95,7 @@ export const projectsData = [
         description: 'An automated, AI-powered job discovery system that searches applicant tracking systems for remote software engineering opportunities, evaluates and ranks job compatibility using structured LLM outputs, and delivers personalized recommendations through Discord. Features persistent job deduplication, automated testing, and scheduled cloud execution.',
         github: 'https://github.com/chrismar303/job-watcher-ai/',
         tags: ['Python', 'Gemini API', 'Pydantic', 'SQLite', 'Pytest', 'GitHub Actions', 'Discord API'],
-        status: 'In Development',
+        status: 'Working MVP',
         image: jobWatcherAI,
         slug: 'job-watcher-ai'
     },
@@ -257,6 +258,6 @@ export const personalData = {
     email: 'Chrismar303.dev@gmail.com',
     location: 'Southern California, USA',
     resume: 'https://drive.google.com/file/d/1S31tMcX92S0BgwREuemXpVarx83wS103/view?usp=sharing',
-    github: 'https://github.com/chrismar303?tab=repositories',
+    github: 'https://github.com/chrismar303',
     linkedin: 'https://www.linkedin.com/in/christian-martinez303/'
 }

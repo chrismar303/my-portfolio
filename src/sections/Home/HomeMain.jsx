@@ -15,6 +15,17 @@ const HomeMain = () => {
                 {/* Hero  */}
                 <Hero />
 
+                {/* Open to opportunities indicator */}
+                <div className="mt-4 flex items-start gap-2 text-sm text-gray-600">
+                    <span
+                        className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full bg-green-500"
+                        aria-hidden="true"
+                    />
+                    <span>
+                        Open to remote full-time and contract opportunities
+                    </span>
+                </div>
+
                 {/* Details */}
                 <Details />
 
