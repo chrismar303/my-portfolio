@@ -1,27 +1,21 @@
-import Skills from './Skills';
-import { aboutData }  from '../../data';
+import { aboutData } from '../../data';
 
 const Content = () => {
     return (
-        <div className="flex-1 p-2 lg:h-1/2 lg:m-auto lg:pl-8 ">
-            {/* about */}
-            <ContentSection title="Who I Am">
-                <p className="mt-2 font-light whitespace-pre-line">{aboutData.body}</p>
-            </ContentSection>
-            {/* skills sections */}
-            <ContentSection title="Skills">
-                <Skills />
-            </ContentSection>
-        </div>
-    )
-}
-
-
-function ContentSection({ title, children }) {
-    return (
         <div>
-            <h3 className="mt-4 text-lg font-semibold text-red-500 lg:mt-2">{title}</h3>
-            {children}
+            <h3 className="text-2xl font-bold
+                text-gray-900 sm:text-3xl">
+                Hi, I'm Chrismar<span className="text-red-600">.</span>
+            </h3>
+
+            <div className="mt-5 space-y-4 leading-relaxed
+                text-gray-600">
+                {aboutData.body.map(paragraph => (
+                    <p key={paragraph}>
+                        {paragraph}
+                    </p>
+                ))}
+            </div>
         </div>
     )
 }

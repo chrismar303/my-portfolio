@@ -10,33 +10,80 @@ import jobWatcherAI from './assets/images/discord-notifications.png';
 import fuzzySearch from './assets/images/fuzzy-search.png';
 import bandwithQoS from './assets/images/bandwidth-QoS.png';
 import aboutImage from './assets/images/about3.JPG';
-import { FaReact, FaPython, FaJs, FaNodeJs, FaJava, FaGraduationCap } from "react-icons/fa";
-import { SiTypescript, SiNextdotjs, SiPostgresql, SiGit, SiDocker, SiVite } from "react-icons/si";
 
 export const aboutData = {
     image: aboutImage,
-    imageAlt: 'me',
-    body: `Hi! I am Chrismar, a Software Engineer and first-generation university graduate with both a Bachelor of Science and a Master of Science in Computer Science from the University of California, Irvine.\n
-           I'm passionate about building software, solving complex problems, and bringing ideas to life. My experience includes developing and maintaining production software, building full-stack applications, and working with cloud infrastructure and distributed systems.\n
-           During my graduate studies, I became especially interested in artificial intelligence, particularly large language models (LLMs) and their practical applications in software engineering. I enjoy exploring emerging technologies and continuously expanding my technical expertise.`,
-    education: [ 
-        { title: 'Master of Science in Computer Science', subtitle: 'University of California, Irvine', date: 'December 2025', icon: < FaGraduationCap /> },
-        { title: 'Bachelor of Science in Computer Science', subtitle: 'University of California, Irvine', icon: < FaGraduationCap /> },
+    imageAlt: 'Chrismar celebrating his graduation',
+    body: [
+        "I am a Software Engineer and first-generation university graduate with both a Bachelor of Science and a Master of Science in Computer Science from the University of California, Irvine.",
+        "I'm passionate about building software, solving complex problems, and bringing ideas to life. My experience includes developing and maintaining production software, building full-stack applications, and working with cloud infrastructure and distributed systems.",
+        "During my graduate studies, I became especially interested in artificial intelligence, particularly large language models (LLMs) and their practical applications in software engineering. I enjoy exploring emerging technologies and continuously expanding my technical expertise."
     ],
-    skills: { 
-        'Next': { icon: <SiNextdotjs /> },
-        'Typescript': { icon: <SiTypescript />, color: 'text-blue-700' },
-        'React': { icon: <FaReact />, color: 'text-blue-500' },
-        'Node': { icon: <FaNodeJs />, color: 'text-green-500' },
-        'Javascript': { icon: <FaJs />, color: 'text-yellow-200' },
-        'Java': { icon: <FaJava />, color: 'text-red-500' },
-        'Python' : { icon: <FaPython />, color: 'text-yellow-400'},
-        'SQL': { icon: <SiPostgresql />, color: 'text-blue-500' },
-        'Git': { icon: <SiGit />, color: 'text-red-600' },
-        'Docker': { icon: <SiDocker />, color: 'text-blue-700' },
-        'Vite': { icon: <SiVite />, color: 'text-purple-700' }
-    }
-
+    education: [
+        {
+            id: 1,
+            title: 'Master of Science',
+            field: 'Computer Science',
+            university: 'UC Irvine',
+            date: 'December 2025',
+            featured: true
+        },
+        {
+            id: 2,
+            title: 'Bachelor of Science',
+            field: 'Computer Science',
+            university: 'UC Irvine',
+            featured: false
+        }
+    ],
+    skills: [
+        {
+            id: 'frontend',
+            title: 'Frontend',
+            technologies: [
+                'React',
+                'Next.js',
+                'TypeScript',
+                'JavaScript',
+                'Tailwind CSS',
+                'Vite'
+            ]
+        },
+        {
+            id: 'backend',
+            title: 'Backend & APIs',
+            technologies: [
+                'Python',
+                'FastAPI',
+                'Java',
+                'Spring Boot',
+                'Node.js',
+                'Express'
+            ]
+        },
+        {
+            id: 'infrastructure',
+            title: 'Data & Infrastructure',
+            technologies: [
+                'SQL',
+                'PostgreSQL',
+                'SQLite',
+                'Docker',
+                'Git',
+                'GitHub Actions'
+            ]
+        },
+        {
+            id: 'ai-ml',
+            title: 'AI & Machine Learning',
+            technologies: [
+                'PyTorch',
+                'LLMs',
+                'Deep Learning',
+                'Gemini API'
+            ]
+        }
+    ]
 }
 
 export const projectsData = [
