@@ -5,7 +5,7 @@ import SocialLinks from './SocialLinks';
 
 const Footer = () => {
     return (
-        <footer className="text-gray-600 border-t border-gray-200 bg-gray-50">
+        <footer className="text-gray-600 bg-gray-50">
             <div className="container px-5 py-8 mx-auto flex gap-6 items-center sm:flex-row flex-col lg:w-10/12 ">
                 
                 <Link to="home" spy={true} smooth={true} offset={0} duration={1250} className="flex font-medium items-center md:justify-start justify-center text-gray-900">
