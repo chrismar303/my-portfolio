@@ -132,7 +132,7 @@ function Buttons() {
                     focus-visible:outline-2 focus-visible:outline-red-600
                     focus-visible:outline-offset-2"
             >
-                View Résumé
+                View Resume
                 <FaFileAlt aria-hidden="true" />
             </a>
         </div>
