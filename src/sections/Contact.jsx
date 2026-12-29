@@ -112,7 +112,7 @@ const Contact = () => {
 
                             <ContactDetail
                                 icon={FaFileAlt}
-                                label="View Résumé"
+                                label="View Resume"
                                 href={personalData.resume}
                                 external
                             />
