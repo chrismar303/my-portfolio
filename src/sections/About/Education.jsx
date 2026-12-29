@@ -1,33 +1,76 @@
-import { aboutData }  from '../../data';
+import { FaGraduationCap } from 'react-icons/fa';
+import { aboutData } from '../../data';
 
 const Education = () => {
     return (
-        <ul>
-            {aboutData.education?.map((item, index) => (
-                <li key={index}><EducationItem title={item.title} subtitle={item.subtitle} date={item.date} icon={item.icon} /></li>
-            ))}
-        </ul>
+        <div>
+            <h3 className="sr-only">Education</h3>
+
+            <ul className="grid overflow-hidden rounded-xl
+                border border-red-100
+                md:grid-cols-[1.1fr_1fr]">
+
+                {aboutData.education.map(degree => (
+                    <EducationItem
+                        key={degree.id}
+                        degree={degree}
+                    />
+                ))}
+
+            </ul>
+        </div>
     )
 }
 
-function EducationItem({ title, subtitle, date, icon }) {
-    return (
-        <div className="flex bg-gray-50 shadow p-4 mt-2">
-            {/* left: main info */}
-            <div className="flex flex-1 flex-col">
-                <h4 className="font-semibold">{title}</h4>
-                <p className="font-light text-gray-600">{subtitle}</p>
-                {date && (
-                    <p className="text-xs text-gray-500 mt-1">{date}</p>
-                )}
-            </div>
-            {/* right: extra data */}
-            <div className="flex items-center justify-center w-16">
-                <span className="text-lg text-red-500">{icon}</span>
-            </div>
-        </div>
-    )
+function EducationItem({ degree }) {
+    const { title, field, university, date, featured } = degree;
 
-} 
+    return (
+        <li
+            className={`flex items-center gap-4
+                p-4 sm:p-6
+                ${featured
+                    ? 'bg-linear-to-r from-red-800 to-red-600 text-white'
+                    : 'bg-red-50 text-gray-900'}`}
+        >
+            {/* Degree icon */}
+            <FaGraduationCap
+                className={`shrink-0 text-3xl
+                    ${featured
+                        ? 'text-white'
+                        : 'text-red-600'}`}
+                aria-hidden="true"
+            />
+
+            {/* Degree information */}
+            <div className="min-w-0">
+
+                <h4 className={`font-bold
+                    ${featured
+                        ? 'text-xl sm:text-2xl'
+                        : 'text-lg sm:text-xl'}`}>
+                    {title}
+                </h4>
+
+                <p className={`mt-1 text-sm sm:text-base
+                    ${featured
+                        ? 'text-white'
+                        : 'text-gray-600'}`}>
+                    {field} · {university}
+                </p>
+
+                {date && (
+                    <p className={`mt-2 text-xs
+                        ${featured
+                            ? 'text-white'
+                            : 'text-gray-500'}`}>
+                        {date}
+                    </p>
+                )}
+
+            </div>
+        </li>
+    )
+}
 
 export default Education;

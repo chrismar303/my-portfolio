@@ -1,18 +1,29 @@
-import { aboutData }  from '../../data';
-import Education from './Education';
+import { aboutData } from '../../data';
 
-// {/* TODO consider component rename now that education is here */}
 const ImageBanner = () => {
     return (
-    <div>
-        <div className="flex-1 flex justify-center overflow-hidden lg:rounded-sm">
-            <img className="max-h-96 object-cover" src={aboutData.image} alt={aboutData.imageAlt} />
+        <div className="relative isolate p-3 sm:p-5">
+
+            {/* Decorative background */}
+            <div
+                className="absolute inset-0 -z-10
+                    rounded-[40%_1rem_40%_1rem]
+                    bg-linear-to-br from-red-100
+                    via-red-50 to-white"
+                aria-hidden="true"
+            />
+
+            {/* Photograph */}
+            <img
+                src={aboutData.image}
+                alt={aboutData.imageAlt}
+                loading="lazy"
+                decoding="async"
+                className="w-full rounded-xl border-4
+                    border-white object-cover shadow-lg"
+            />
+
         </div>
-        <div className='px-2 lg:px-0'>
-            <h3 className="mt-4 text-lg font-semibold text-red-500 lg:mt-2">Education</h3>
-            <Education /> 
-        </div>
-    </div>
     )
 }
 
