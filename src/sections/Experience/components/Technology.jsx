@@ -1,9 +1,11 @@
 const Technology = ({ name }) => {
     return (
-        <div className="bg-white shadow-md py-2 md:px-8 px-4 md:rounded-none rounded-xl">
+        <span className="inline-flex items-center rounded-md
+            border border-gray-200 bg-gray-50
+            px-3 py-1.5 text-xs font-medium text-gray-700">
             {name}
-        </div>
+        </span>
     )
 }
 
-export default Technology
+export default Technology;

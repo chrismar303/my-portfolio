@@ -1,40 +1,67 @@
-import Section from '../../components/Section';
+import ExperienceHeader from './components/ExperienceHeader';
+import ExperienceContributions from './components/ExperienceContributions';
 import Technology from './components/Technology';
+import './Experience.css';
 
 const Experience = () => {
     const technologies = ['Java', 'JavaScript', 'Python', 'Spring Boot', 'Vue.js', 'SQL', 'MongoDB', 'Docker', 'Azure', 'JUnit', 'Jest', 'Vuetify', 'HTML5', 'CSS3', 'SCSS']
     return (
-        <section id="experience" className="flex flex-col justify-center items-center bg-gray-50">
-            <Section title="Professional Experience" subtitle="What I have done!">
-                <div className="md:w-3/5 w-4/5">
-                    <h3 className="font-bold mb-0">
-                        <span className="text-lg">Software Engineer</span>
-                        <span className="text-red-500"> @ Applied Medical</span>
-                    </h3>
-                    <span className="text-sm font-bold text-gray-500">March 2022 - June 2023</span>
-                    <span className='text-gray-900'> • </span>
-                    <span className="text-sm font-medium text-gray-400">Rancho Santa Margarita, CA</span>
-                    {/* TODO update bullet point design */}
-                    <ul className="list-disc flex flex-col gap-2 mt-4 ml-4 bullet-point-list">
-                        <li>Developed and maintained production frontend features, pages, and interactive data visualizations for a web-based medical simulation platform used by residents and surgeons</li>
-                        <li>Designed and implemented backend services, REST APIs, relational database schemas, and migration scripts supporting core application functionality</li>
-                        <li>Designed automated backup and disaster recovery workflows using Dockerized services, scheduled jobs, and Azure cloud storage, identifying and resolving failures in the existing implementation</li>
-                        <li>Developed JUnit and Jest test suites and participated in stress testing efforts to improve release readiness and application reliability</li>
-                        <li>Collaborated with a 7-person Agile engineering team on feature design, technical planning, bug fixes, and production releases</li>
-                    </ul>
-                    {/* TODO update tech? is this only applied tech ?  */}
-                    <div className="mt-8">
-                        <h4 className="font-semibold text-gray-500 mb-4">Technologies</h4>
-                        <ul className="flex flex-wrap gap-4 justify-center">
-                            {technologies.map(name => (
-                                <li key={name}>
-                                    <Technology name={name} />
-                                </li>
-                            ))}
-                        </ul>
-                    </div>
+        <section
+            id="experience"
+            className="experience-background relative isolate
+                overflow-hidden px-3 py-12 sm:px-6 sm:py-16 lg:py-20"
+        >
+            <div className="relative z-10 mx-auto max-w-5xl">
+
+                {/* Section heading */}
+                <div className="mb-10 text-center">
+                    <h2 className="text-2xl font-bold text-gray-900 sm:text-3xl">
+                        Professional Experience
+                    </h2>
+
+                    <div
+                        className="mx-auto mt-3 h-0.5 w-10 rounded-full bg-red-600"
+                        aria-hidden="true"
+                    />
                 </div>
-            </Section>
+
+                {/* Card container */}
+                <div className="relative isolate">
+
+                    {/* Decorative layer */}
+                    <div
+                        className="absolute -inset-x-1 inset-y-0 -z-10
+                            translate-y-2 sm:-rotate-1 rounded-2xl bg-red-100"
+                        aria-hidden="true"
+                    />
+
+                    {/* Experience card */}
+                    <article className="overflow-hidden rounded-2xl border
+                        border-gray-200 bg-white shadow-xl shadow-red-950/5">
+
+                        <ExperienceHeader />
+
+                        <div className="p-4 sm:p-6 md:p-8">
+
+                            <ExperienceContributions />
+
+                            <div className="mt-8 border-t border-gray-200 pt-6">
+                                <h4 className="mb-4 text-sm font-semibold text-gray-700">
+                                    Technologies used at Applied Medical
+                                </h4>
+
+                                <ul className="flex flex-wrap gap-2">
+                                    {technologies.map(name => (
+                                        <li key={name}>
+                                            <Technology name={name} />
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </section>
     )
 }
