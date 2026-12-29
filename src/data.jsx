@@ -42,16 +42,18 @@ export const aboutData = {
 export const projectsData = [
     {
         id: 0,
+        tier: 'featured',
         title: 'JobWatcher AI',
         description: 'An automated, AI-powered job discovery system that searches applicant tracking systems for remote software engineering opportunities, evaluates and ranks job compatibility using structured LLM outputs, and delivers personalized recommendations through Discord. Features persistent job deduplication, automated testing, and scheduled cloud execution.',
         github: 'https://github.com/chrismar303/job-watcher-ai/',
         tags: ['Python', 'Gemini API', 'Pydantic', 'SQLite', 'Pytest', 'GitHub Actions', 'Discord API'],
-        date: 'In Development',
+        status: 'In Development',
         image: jobWatcherAI,
         slug: 'job-watcher-ai'
     },
     {
         id: 1,
+        tier: 'featured',
         title: 'LeanMe AI',
         description: 'Developing a full-stack, location-aware food discovery platform that helps users find meals based on nutritional goals and dietary preferences, with future support for AI-powered recommendations and personalized meal ranking.',
         resource: { 
@@ -60,12 +62,15 @@ export const projectsData = [
         },
         github: 'https://github.com/chrismar303/lean-me-ai/',
         tags: ['React', 'Next.js', 'TypeScript', 'Python', 'FastAPI', 'Tailwind CSS'],
-        date: 'In Development',
+        status: 'In Development',
         image: leanMeAI,
         slug: 'leanme-ai'
     },
     {
         id: 2,
+        tier: 'graduate',
+        status: 'Completed',
+        date: 'June 2025',
         title: 'LLM-Based Concurrency Test Generation',
         description: 'Used Large Language Models to generate concurrency-focused test cases for lock-free data structures. Evaluated the ability of LLMs to uncover race conditions, ABA problems, and atomicity violations through multithreaded stress testing.',
         resource: {
@@ -73,11 +78,13 @@ export const projectsData = [
             label: 'View Report'
         },
         tags: ['C++20', 'Concurrency', 'LLMs'],
-        date: 'June 2025',
         image: llmTest
     },
     {
         id: 3,
+        tier: 'graduate',
+        status: 'Completed',
+        date: 'March 2025',
         title: 'Distributed Wikipedia Fuzzy Search Engine',
         description: 'Built a distributed search engine capable of indexing and querying large-scale Wikipedia datasets. Developed frontend and backend services, load balancing, and distributed query execution on AWS.',
         resource: { 
@@ -85,11 +92,13 @@ export const projectsData = [
             label: 'View Report'
         },
         tags: ['ReactJS', 'NodeJS', 'Express', 'AWS', 'EC2', 'Apache', 'Lucene'],
-        date: 'March 2025',
         image: fuzzySearch
     },
     {
         id: 4,
+        tier: 'graduate',
+        status: 'Completed',
+        date: 'December 2025',
         title: 'ML-Based Network QoS Control',
         description: 'Explored machine learning approaches for adaptive network QoS control using Autoencoder and LSTM models. Evaluated performance under dynamic network conditions including congestion, latency, and packet loss.',
         resource: { 
@@ -97,20 +106,21 @@ export const projectsData = [
             label: 'View Report'
         },
         tags: ['Python', 'Deep Learning', 'Networking'],
-        date: 'December 2025',
         image: bandwithQoS
     },
     {
         id: 5,
+        tier: 'archived',
         title: 'Food Draw',
         description: 'A fun Vue 3 Application to help you and your buddies choose a great restaurant so you all can stop the fighting and start the eating.',
         github: 'https://github.com/chrismar303/food-of-luck',
         tags: ['Vue3', 'TailwindCSS', 'YelpAPI'],
-        date: 'In Progress 🔨',
+        date: 'March 2023',
         image: foodDraw
     },
     {
         id: 6,
+        tier: 'archived',
         title: 'COVID-19 Tracker', 
         description: 'A React Application that tracks global data pertaining to COVID-19. Also allows for country-specific inspection of data.\n', 
         resource: { 
@@ -122,7 +132,8 @@ export const projectsData = [
         image: projectOne 
     },
     {
-        id: 7, 
+        id: 7,
+        tier: 'archived',
         title: 'FOODAR', 
         description: 'A NodeJS Fullstack Application that tracks a user’s list of establishments or restaurants the user would like to visit. When the logs in, establishments are listed in the order of closest proximity', 
         resource: { 
@@ -135,6 +146,7 @@ export const projectsData = [
     },
     {
         id: 8,
+        tier: 'archived',
         title: 'Stock ROI Projector', 
         description: 'A Python program that calculates the user’s Return On Investment (ROI) based on the user’s selected time interval and growth expectations.', 
         github: 'https://github.com/chrismar303/stock_projector',
@@ -144,6 +156,7 @@ export const projectsData = [
     },
     {
         id: 9,
+        tier: 'archived',
         title: 'Class Tracker', 
         description: 'A Python program that uses the selenium library to automate the process of checking a class’ availability status.', 
         github: 'https://github.com/chrismar303/mtsac-class-tracker',
@@ -153,6 +166,7 @@ export const projectsData = [
     },
     {
         id: 10,
+        tier: 'archived',
         title: 'Movie Showtimes Link Scraper', 
         description: 'A Python program that automates the process of finding all AMC movie showtimes based on a given zip code. Ticket purchase links and showtimes are saved onto a local file.', 
         github: 'https://github.com/chrismar303/movie_showtimes_scraper',
