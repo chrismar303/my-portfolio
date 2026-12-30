@@ -8,7 +8,15 @@ const Footer = () => {
         <footer className="text-gray-600 bg-gray-50">
             <div className="container px-5 py-8 mx-auto flex gap-6 items-center sm:flex-row flex-col lg:w-10/12 ">
                 
-                <Link to="home" spy={true} smooth={true} offset={0} duration={1250} className="flex font-medium items-center md:justify-start justify-center text-gray-900">
+                <Link
+                    href="#home"
+                    to="home"
+                    spy={true}
+                    smooth={true}
+                    offset={0}
+                    duration={1250}
+                    className="flex font-medium items-center md:justify-start justify-center text-gray-900"
+                >
                     <span className="p-3  text-white rounded-full shadow bg-red-500">
                         { <FaTerminal />}
                     </span>
