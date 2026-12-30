@@ -52,6 +52,7 @@ const HomeBanner = () => {
                 <img
                     src={meImg}
                     alt="Christian Martinez"
+                    fetchpriority="high"
                     className="relative z-10 h-full w-full rounded-full
                         border-4 border-white object-cover shadow-xl"
                 />
